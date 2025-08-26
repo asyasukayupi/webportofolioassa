@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    background: #f4f7f8;
+    font-family: 'Open Sans', sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+  }
+
+  /* Ganti ini aja, dari flex ke grid 2x2 */
+  .contacts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 30px; /* jarak antar kotak */
+    max-width: 700px;
+    width: 100%;
+  }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    padding: 25px 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+    color: #2c3e50;
+    text-decoration: none;
+  }
+
+  .card:hover {
+    box-shadow: 0 10px 25px rgba(44, 62, 80, 0.2);
+    transform: translateY(-6px);
+  }
+
+  .card i {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    color: #4a90e2;
+    transition: color 0.25s ease;
+  }
+
+  .card:hover i {
+    color: #357ABD;
+  }
+
+  .card h2 {
+    font-size: 1.15rem;
+    margin: 6px 0 8px;
+    font-weight: 600;
+  }
+
+  .card p {
+    font-size: 0.9rem;
+    word-wrap: break-word;
+    color: #555;
+    margin: 0;
+  }
+
+  @media (max-width: 480px) {
+    .contacts {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+    .card {
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+}
+.back {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 10px 25px;
+  background: #ff9838;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 6px rgba(255, 114, 19, 0.986);
+}
